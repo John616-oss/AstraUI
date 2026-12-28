@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">AstraUI</string>
+    <string name="launcher_activity_label">AstraUI Home</string>
+    <string name="app_tagline">Minimalist System Experience</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_launcher">Launcher</string>
+    <string name="nav_lockscreen">Lock</string>
+    <string name="nav_components">Kit</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_astra_logo">AstraUI emblem</string>
+    <string name="cd_wallpaper_preview">AstraUI wallpaper backdrop</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="phase_three_badge">Phase 3 • Lock Screen</string>
+    <string name="phase_four_badge">Phase 4 • Control Center</string>
+    <string name="phase_five_badge">Phase 5 • Notifications</string>
+    <string name="phase_six_badge">Phase 6 • Status &amp; Nav</string>
+    <string name="phase_seven_badge">Phase 7 • Settings Suite</string>
+    <string name="phase_eight_badge">Phase 8 • System Integration</string>
+    <string name="phase_nine_badge">Phase 9 • AOSP Track</string>
+    <string name="phase_ten_badge">v1.0.0 • Release Ready</string>
+    <string name="control_center_title">Control Center</string>
+    <string name="notification_service_label">AstraUI Notification Center</string>
+    <string name="preview_status_note">In-app preview • Android status bar remains system-managed</string>
+    <string name="lock_security_note">Ambient preview only • Android\'s secure lock screen and authentication stay untouched.</string>
+    <string name="target_device_label">Target: Samsung Galaxy A15 5G (SM-A156E)</string>
+    <string name="launcher_role_title">Default Launcher Integration</string>
+    <string name="launcher_role_phase_note">AstraUI registers as a standard Android Home app (CATEGORY_HOME). Set it as your default Home anytime — your system security and lock screen stay untouched.</string>
+    <string name="error_no_handler">No compatible system app found for this action.</string>
+    <string name="search_apps_hint">Search installed apps…</string>
+    <string name="app_drawer_title">App Library</string>
+    <string name="empty_drawer_search">No matching apps found</string>
+    <string name="empty_hidden_apps">No hidden apps</string>
+</resources>

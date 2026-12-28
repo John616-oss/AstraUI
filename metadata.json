@@ -1,0 +1,6 @@
+{
+  "name": "AstraUI",
+  "description": "An iOS-inspired minimalist Android UI foundation, design system, and custom launcher workspace prepared for Samsung Galaxy A15 5G.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
