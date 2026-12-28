@@ -23,7 +23,8 @@ The Gradle release signing block reads credentials from environment variables (`
 - **Never** commit `.jks` keystores, passwords, or `local.properties` to source control.
 
 ## GitHub Actions Automation
-`.github/workflows/android-ci.yml` runs on pushes and pull requests to `main`:
-1. Configures JDK 21 + Gradle cache.
+`.github/workflows/android-ci.yml` runs on pushes to `main`, `v*` tags, pull requests to `main`, and manual `workflow_dispatch`:
+1. Configures JDK 21 + Gradle cache and prepares `debug.keystore`.
 2. Runs `./gradlew :app:testDebugUnitTest`.
-3. Builds `./gradlew :app:assembleDebug` and uploads the APK artifact.
+3. Builds `./gradlew :app:assembleDebug` and uploads the APK to **Actions Artifacts** (`astraui-debug-apk`).
+4. On non-PR runs, publishes the APK to **GitHub Releases** (`latest-debug` pre-release for `main`/manual runs, or a versioned release for `v*` tags).
